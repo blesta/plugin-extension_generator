@@ -2,6 +2,11 @@
 
 [![Build Status](https://travis-ci.org/blesta/plugin-extension_generator.svg?branch=master)](https://travis-ci.org/blesta/plugin-extension_generator) [![Coverage Status](https://coveralls.io/repos/github/blesta/plugin-extension_generator/badge.svg?branch=master)](https://coveralls.io/github/blesta/plugin-extension_generator?branch=master)
 
+> **Development use only.** This plugin is intended for local extension
+> development and should not be installed on a production server. For
+> AI-assisted extension development, use the
+> [extension dev kit](https://github.com/blesta/extension-dev-kit) instead.
+
 This is a plugin for automatically generating files for new Blesta extensions.
 
 ## Install the Plugin
